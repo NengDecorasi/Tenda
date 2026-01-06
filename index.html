@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Neng Decorasi | Dekorasi Mewah & Elegan</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header class="hero">
+        <div class="overlay"></div>
+        <nav>
+            <div class="logo">Neng<span>Decorasi</span></div>
+        </nav>
+        
+        <div class="hero-content">
+            <h1>Momen Bersejarah Dengan Dekorasi Mewah</h1>
+            <p>Spesialis Tenda Pernikahan & Khitanan Berkualitas Tinggi</p>
+            <a href="#order" class="btn-primary">Pesan Sekarang</a>
+        </div>
+    </header>
+
+    <section class="services">
+        <h2 class="section-title">Layanan Kami</h2>
+        <div class="service-container">
+            <div class="card">
+                <div class="card-img">
+                    <img src="pengantin.jpg" alt="Tenda Pengantin">
+                </div>
+                <div class="card-info">
+                    <h3>Tenda Pengantin</h3>
+                    <p>Dekorasi eksklusif dengan pilihan warna elegan untuk hari pernikahan Anda.</p>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-img">
+                    <img src="khitann.jpg" alt="Tenda Khitanan">
+                </div>
+                <div class="card-info">
+                    <h3>Tenda Khitanan</h3>
+                    <p>Tenda rapi dan nyaman untuk acara syukuran khitanan putra tercinta.</p>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-img">
+                    <img src="vip.jpg" alt="Paket VIP">
+                </div>
+                <div class="card-info">
+                    <h3>Paket VIP</h3>
+                    <p>Lengkap dengan AC, kursi futura, panggung, dan dekorasi bunga segar.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+        
+    <section id="order" class="order-section">
+        <div class="form-container">
+            <h2>Konsultasi & Pemesanan</h2>
+            <p>Silakan isi form di bawah, admin kami akan menghubungi Anda via WhatsApp.</p>
+            
+            <form id="whatsappForm">
+                <div class="input-group">
+                    <label>Nama Lengkap</label>
+                    <input type="text" id="nama" placeholder="Masukkan nama Anda" required>
+                </div>
+                <div class="input-group">
+                    <label>Jenis Layanan</label>
+                    <select id="layanan">
+                        <option value="Tenda Pengantin">Tenda Pengantin</option>
+                        <option value="Tenda Khitanan">Tenda Khitanan</option>
+                        <option value="Paket VIP">Paket VIP / Lengkap</option>
+                    </select>
+                </div>
+                <div class="input-group">
+                    <label>Tanggal Acara</label>
+                    <input type="date" id="tanggal" required>
+                </div>
+                <div class="input-group">
+                    <label>Alamat Lokasi</label>
+                    <textarea id="alamat" placeholder="Contoh: Jl. Melati No. 12, Jakarta" rows="3" required></textarea>
+                </div>
+                <button type="submit" class="btn-whatsapp">Kirim via WhatsApp</button>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 <strong></strong>. Desain Mewah & Terpercaya.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
